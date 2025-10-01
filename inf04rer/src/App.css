@@ -1,0 +1,13 @@
+#boxviev{
+  height: 200px;
+  width: 100%;
+}
+body{
+  background-color: cornsilk;
+}
+.manain{
+  text-align: center;
+}
+input{
+  width: 60%;
+}
